@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Roulette - 究極の選択</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>PREMIUM ROULETTE</h1>
+            <p>運命の瞬間を楽しもう</p>
+        </header>
+
+        <main class="three-column-layout">
+            <aside class="history-side">
+                <div class="glass-card history-card">
+                    <h2>履歴</h2>
+                    <ul id="historyList" class="history-list">
+                        <!-- History items will be added here -->
+                    </ul>
+                    <div class="action-buttons">
+                        <button id="clearHistoryButton" class="secondary-btn">履歴をクリア</button>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="roulette-section">
+                <div class="wheel-container">
+                    <div class="pointer"></div>
+                    <canvas id="rouletteWheel"></canvas>
+                    <button id="spinButton" class="spin-btn">SPIN</button>
+                </div>
+            </div>
+
+            <aside class="controls-section">
+                <div class="glass-card">
+                    <h2>設定</h2>
+                    <div class="input-group">
+                        <input type="text" id="itemInput" placeholder="新しい項目を入力..." maxlength="20">
+                        <button id="addButton" class="add-btn">+</button>
+                    </div>
+                    <ul id="itemList" class="item-list">
+                        <!-- Items will be added here -->
+                    </ul>
+                    <div class="action-buttons">
+                        <button id="clearButton" class="secondary-btn">項目をクリア</button>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <div id="resultModal" class="modal">
+            <div class="modal-content glass-card">
+                <h3>結果発表</h3>
+                <div id="resultValue" class="result-text">---</div>
+                <button id="closeModal" class="primary-btn">閉じる</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
